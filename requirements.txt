@@ -1,0 +1,5 @@
+numpy
+scipy
+matplotlib
+mpmath
+torch  # only for half_filling_spectra.py and half_filling_wall_sectors.py
